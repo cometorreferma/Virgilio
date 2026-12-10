@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Uno spazio essenziale per poesie, pensieri, letteratura e filosofia.">
+  <title>Ilgattoelavolpe</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbf7e9;
+      --ink: #29231d;
+      --muted: #7e725f;
+      --line: #e7dfca;
+      --accent: #806b45;
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.7; }
+    a { color: inherit; text-decoration-color: #aeb0a5; text-underline-offset: .22em; }
+    a:hover { color: var(--accent); }
+    .wrap { width: min(100% - 3rem, 720px); margin-inline: auto; }
+    header { padding: 2rem 0; display: flex; justify-content: space-between; align-items: baseline; gap: 2rem; }
+    .wordmark { font-size: .98rem; letter-spacing: .04em; text-decoration: none; }
+    nav { display: flex; gap: 1.2rem; font: .78rem/1.4 system-ui, sans-serif; color: var(--muted); }
+    nav a { text-decoration: none; }
+    .hero { padding: clamp(5rem, 15vw, 9rem) 0 6rem; border-bottom: 1px solid var(--line); }
+    .eyebrow, .date, .section-label { font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+    h1 { font-size: clamp(2rem, 9vw, 5.4rem); font-weight: 400; letter-spacing: -.055em; line-height: .98; margin: 1.25rem 0; }
+    .intro { max-width: 34rem; color: #514638; font-size: 1.08rem; }
+    main { padding: 4rem 0 5rem; }
+    .section-label { margin: 0 0 1.5rem; }
+    .entries { list-style: none; padding: 0; margin: 0; }
+    blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.15rem, 3vw, 1.45rem); font-style: italic; }
+    blockquote cite { display: block; margin-top: 1rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .08em; font-style: normal; text-transform: uppercase; }
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font: .78rem/1.5 system-ui, sans-serif; display: flex; justify-content: space-between; gap: 1rem; }
+    @media (max-width: 520px) {
+      .wrap { width: min(100% - 2rem, 720px); }
+      header { align-items: flex-start; flex-direction: column; gap: .8rem; }
+      nav { gap: 1rem; }
+      footer { flex-direction: column; gap: .25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="wordmark" href="#top">Ilgattoelavolpe</a>
+    </header>
+
+    <section class="hero" id="top" aria-labelledby="title">
+      <h1 id="title">Ilgattoelavolpe</h1>
+      <p class="intro">Uno spazio per le parole da custodire e le domande da portare con sé lungo il cammino.</p>
+    </section>
+
+    <main id="writing">
+      <blockquote>
+        «Fatti non foste a viver come bruti,<br>ma per seguir virtute e canoscenza.»
+        <cite>Dante Alighieri · Inferno, XXVI</cite>
+      </blockquote>
+    </main>
+
+    <footer>
+      <span>Ilgattoelavolpe</span>
+    </footer>
+  </div>
+</body>
+</html>
