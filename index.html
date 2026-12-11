@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6f2">
-  <meta name="description" content="Uno spazio essenziale per poesie, pensieri, letteratura e filosofia.">
+  <meta name="description" content="Uno spazio per le parole da custodire e le domande da portare con sé lungo il cammino.">
   <title>Ilgattoelavolpe</title>
   <style>
     :root {
@@ -29,17 +29,24 @@
     .hero { padding: clamp(5rem, 15vw, 9rem) 0 6rem; border-bottom: 1px solid var(--line); }
     .eyebrow, .date, .section-label { font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
     h1 { font-size: clamp(2rem, 9vw, 5.4rem); font-weight: 400; letter-spacing: -.055em; line-height: .98; margin: 1.25rem 0; }
+    h2 { font-size: clamp(1.7rem, 5vw, 2.5rem); font-weight: 400; letter-spacing: -.035em; line-height: 1.1; margin: 0 0 1.5rem; }
     .intro { max-width: 34rem; color: #514638; font-size: 1.08rem; }
     main { padding: 4rem 0 5rem; }
     .section-label { margin: 0 0 1.5rem; }
     .entries { list-style: none; padding: 0; margin: 0; }
-    blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.15rem, 3vw, 1.45rem); font-style: italic; }
-    blockquote cite { display: block; margin-top: 1rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .08em; font-style: normal; text-transform: uppercase; }
+    .post { padding: 0 0 3rem; margin: 0 0 3rem; border-bottom: 1px solid var(--line); }
+    .post:last-child { margin-bottom: 0; }
+    .post h3 { font-size: clamp(1.45rem, 4vw, 2rem); font-weight: 400; line-height: 1.2; margin: .45rem 0 1rem; }
+    blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.05rem, 2.7vw, 1.25rem); font-style: italic; }
+    blockquote p { margin: 0 0 1rem; }
+    blockquote p:last-of-type { margin-bottom: 0; }
+    blockquote cite { display: block; margin-top: 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .08em; font-style: normal; text-transform: uppercase; }
+    .archive { padding: 4rem 0 5rem; border-top: 1px solid var(--line); }
     footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font: .78rem/1.5 system-ui, sans-serif; display: flex; justify-content: space-between; gap: 1rem; }
     @media (max-width: 520px) {
       .wrap { width: min(100% - 2rem, 720px); }
       header { align-items: flex-start; flex-direction: column; gap: .8rem; }
-      nav { gap: 1rem; }
+      nav { gap: 1rem; flex-wrap: wrap; }
       footer { flex-direction: column; gap: .25rem; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -49,6 +56,10 @@
   <div class="wrap">
     <header>
       <a class="wordmark" href="#top">Ilgattoelavolpe</a>
+      <nav aria-label="Navigazione principale">
+        <a href="#writing">Tutti i post</a>
+        <a href="#quando-la-letteratura-ci-legge">Quando la letteratura ci legge</a>
+      </nav>
     </header>
 
     <section class="hero" id="top" aria-labelledby="title">
@@ -56,12 +67,38 @@
       <p class="intro">Uno spazio per le parole da custodire e le domande da portare con sé lungo il cammino.</p>
     </section>
 
-    <main id="writing">
-      <blockquote>
-        «Fatti non foste a viver come bruti,<br>ma per seguir virtute e canoscenza.»
-        <cite>Dante Alighieri · Inferno, XXVI</cite>
-      </blockquote>
+    <main id="writing" aria-labelledby="writing-title">
+      <p class="section-label">Il diario</p>
+      <h2 id="writing-title">Tutti i post</h2>
+      <ol class="entries">
+        <li class="post">
+          <p class="date">Quando la letteratura ci legge</p>
+          <h3>L’estraneo inseparabile da me</h3>
+          <blockquote>
+            <p>Io volevo esser solo in un modo affatto insolito, nuovo. Tutt'al contrario di quel che pensate voi: cioè senza me e appunto con un estraneo attorno. Vi sembra già questo un primo segno di pazzia? Forse perché non riflettete bene.</p>
+            <p>Poteva già essere in me la pazzia, non nego, ma vi prego di credere che l'unico modo d'esser soli veramente è questo che vi dico io. La solitudine non è mai con voi; è sempre senza di voi, è soltanto possibile con un estraneo attorno: luogo o persona che sia, che del tutto vi ignorino, che del tutto voi ignoriate, cosí che la vostra volontà e il vostro sentimento restino sospesi e smarriti in un'incertezza angosciosa e, cessando ogni affermazione di voi, cessi l'intimità stessa della vostra coscienza. La vera solitudine è in un luogo che vive per sé e che per voi non ha traccia né voce, e dove dunque l'estraneo siete voi.</p>
+            <p>Cosí volevo io esser solo. Senza me. Voglio dire senza quel me ch'io già conoscevo, o che credevo di conoscere. Solo con un certo estraneo, che già sentivo oscuramente di non poter piú levarmi di torno e ch'ero io stesso: l'estraneo inseparabile da me.</p>
+            <cite>Luigi Pirandello · <i>Uno, nessuno e centomila</i></cite>
+          </blockquote>
+        </li>
+      </ol>
     </main>
+
+    <section class="archive" id="quando-la-letteratura-ci-legge" aria-labelledby="literature-title">
+      <p class="section-label">Una sezione del blog</p>
+      <h2 id="literature-title">Quando la letteratura ci legge</h2>
+      <ol class="entries">
+        <li class="post">
+          <h3>L’estraneo inseparabile da me</h3>
+          <blockquote>
+            <p>Io volevo esser solo in un modo affatto insolito, nuovo. Tutt'al contrario di quel che pensate voi: cioè senza me e appunto con un estraneo attorno. Vi sembra già questo un primo segno di pazzia? Forse perché non riflettete bene.</p>
+            <p>Poteva già essere in me la pazzia, non nego, ma vi prego di credere che l'unico modo d'esser soli veramente è questo che vi dico io. La solitudine non è mai con voi; è sempre senza di voi, è soltanto possibile con un estraneo attorno: luogo o persona che sia, che del tutto vi ignorino, che del tutto voi ignoriate, cosí che la vostra volontà e il vostro sentimento restino sospesi e smarriti in un'incertezza angosciosa e, cessando ogni affermazione di voi, cessi l'intimità stessa della vostra coscienza. La vera solitudine è in un luogo che vive per sé e che per voi non ha traccia né voce, e dove dunque l'estraneo siete voi.</p>
+            <p>Cosí volevo io esser solo. Senza me. Voglio dire senza quel me ch'io già conoscevo, o che credevo di conoscere. Solo con un certo estraneo, che già sentivo oscuramente di non poter piú levarmi di torno e ch'ero io stesso: l'estraneo inseparabile da me.</p>
+            <cite>Luigi Pirandello · <i>Uno, nessuno e centomila</i></cite>
+          </blockquote>
+        </li>
+      </ol>
+    </section>
 
     <footer>
       <span>Ilgattoelavolpe</span>
