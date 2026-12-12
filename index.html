@@ -34,6 +34,7 @@
     .post-title { font-size: clamp(1.55rem, 4vw, 2.2rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.2; margin: 0 0 1.25rem; }
     blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.05rem, 2.7vw, 1.25rem); font-style: italic; }
     .home-dante { margin: 0 0 3rem; }
+    .home-divider { border: 0; border-top: 1px solid var(--line); margin: -1rem 0 2rem; }
     blockquote p { margin: 0 0 1rem; }
     blockquote p:last-of-type { margin-bottom: 0; }
     blockquote cite { display: block; margin-top: 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .08em; font-style: normal; text-transform: uppercase; }
@@ -73,6 +74,7 @@
             «Fatti non foste a viver come bruti,<br>ma per seguir virtute e canoscenza.»
             <cite>Dante Alighieri · <i>Inferno</i>, XXVI</cite>
           </blockquote>
+          <hr class="home-divider">
           <p class="section-label" id="home-label">Home</p>
           <article>
             <h2 class="post-title">Com’io volevo esser solo</h2>
@@ -97,12 +99,19 @@
             </blockquote>
           </article>
         </section>
+
+        <section id="questions-view" aria-labelledby="questions-title" hidden>
+          <h2 class="section-heading" id="questions-title">So di non sapere</h2>
+          <p>Questo spazio è dedicato alle domande. Sarebbe bello tenere traccia delle cose che non sappiamo e che ci incuriosiscono, e vedere se, da qualche parte nel tempo o nello spazio, hanno trovato una risposta. O magari tante: più o meno certe, diverse tra loro. Risposte che ci convincono, ci cambiano, o semplicemente ci insegnano qualcosa sulle bizzarre regole di questo gioco spaventoso e divertente, che forse regole non ne ha.</p>
+          <p>Una domanda custodita come pretesto per tenere una lanternina sempre accesa su quello spiraglio di mondo che ci lascia intravedere. Una lanternina nascosta in qualche angolino recondito della testa, che si riaccende quando incontra qualcosa che riesce a illuminare: un libro, una poesia, una persona, una città, anche solo una parola…</p>
+        </section>
       </main>
 
       <aside class="menu" aria-label="Sezioni del blog">
         <div class="menu-list">
           <button type="button" data-view="home-view" aria-current="page">Home</button>
           <button type="button" data-view="literature-view">Quando la letteratura ci legge</button>
+          <button type="button" data-view="questions-view">So di non sapere</button>
         </div>
       </aside>
     </div>
