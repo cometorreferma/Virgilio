@@ -33,6 +33,226 @@
     .section-label { margin: 0 0 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
     .section-heading { margin: 0 0 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
     .post-title { font-size: clamp(1.55rem, 4vw, 2.2rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.2; margin: 0 0 1.25rem; }
+    #advent-view article + article { margin-top: 3rem; }
+    blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.05rem, 2.7vw, 1.25rem); font-style: italic; }
+    .home-dante { margin: 0 0 3rem; }
+    .home-divider { border: 0; border-top: 1px solid var(--line); margin: -1rem 0 2rem; }
+    blockquote p { margin: 0 0 1rem; }
+    blockquote p:last-of-type { margin-bottom: 0; }
+    blockquote cite { display: block; margin-top: 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .08em; font-style: normal; text-transform: uppercase; }
+    .menu { justify-self: end; width: 100%; padding-top: .1rem; }
+    .menu-label { margin: 0 0 .75rem; color: var(--muted); font: .68rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+    .menu-list { display: grid; gap: .2rem; }
+    .menu button { border: 0; background: transparent; color: var(--muted); cursor: pointer; text-align: left; padding: .35rem 0; font: .82rem/1.5 system-ui, sans-serif; }
+    .menu button:hover, .menu button[aria-current="page"] { color: var(--ink); }
+    .menu button[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .3em; }
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font: .78rem/1.5 system-ui, sans-serif; }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 2rem, 720px); }
+      .brand-logo { width: 86px; }
+      .wordmark { gap: .65rem; }
+      .layout { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 3rem; }
+      .menu { grid-row: 1; justify-self: stretch; }
+      .menu-list { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="wordmark" href="#top"><img class="brand-logo" src="logo-ilgattoelavolpe-trasparente.png" alt="">Ilgattoelavolpe</a>
+    </header>
+
+    <section class="hero" id="top" aria-labelledby="title">
+      <h1 id="title">Ilgattoelavolpe</h1>
+      <p class="intro">Uno spazio per le parole da custodire e le domande da portare con sé lungo il cammino.</p>
+    </section>
+
+    <div class="layout">
+      <main>
+        <section id="home-view" aria-labelledby="home-label">
+          <blockquote class="home-dante">
+            «Fatti non foste a viver come bruti,<br>ma per seguir virtute e canoscenza.»
+            <cite>Dante Alighieri · <i>Inferno</i>, XXVI</cite>
+          </blockquote>
+          <hr class="home-divider">
+          <p class="section-label" id="home-label">Home</p>
+          <article>
+            <h2 class="post-title">Com’io volevo esser solo</h2>
+            <blockquote>
+              <p>Io volevo esser solo in un modo affatto insolito, nuovo. Tutt'al contrario di quel che pensate voi: cioè senza me e appunto con un estraneo attorno. Vi sembra già questo un primo segno di pazzia? Forse perché non riflettete bene.</p>
+              <p>Poteva già essere in me la pazzia, non nego, ma vi prego di credere che l'unico modo d'esser soli veramente è questo che vi dico io. La solitudine non è mai con voi; è sempre senza di voi, è soltanto possibile con un estraneo attorno: luogo o persona che sia, che del tutto vi ignorino, che del tutto voi ignoriate, cosí che la vostra volontà e il vostro sentimento restino sospesi e smarriti in un'incertezza angosciosa e, cessando ogni affermazione di voi, cessi l'intimità stessa della vostra coscienza. La vera solitudine è in un luogo che vive per sé e che per voi non ha traccia né voce, e dove dunque l'estraneo siete voi.</p>
+              <p>Cosí volevo io esser solo. Senza me. Voglio dire senza quel me ch'io già conoscevo, o che credevo di conoscere. Solo con un certo estraneo, che già sentivo oscuramente di non poter piú levarmi di torno e ch'ero io stesso: l'estraneo inseparabile da me.</p>
+              <cite>Luigi Pirandello · <i>Uno, nessuno e centomila</i></cite>
+            </blockquote>
+          </article>
+        </section>
+
+        <section id="literature-view" aria-labelledby="literature-title" hidden>
+          <h2 class="section-heading" id="literature-title">Quando la letteratura ci legge</h2>
+          <article>
+            <h3 class="post-title">Com’io volevo esser solo</h3>
+            <blockquote>
+              <p>Io volevo esser solo in un modo affatto insolito, nuovo. Tutt'al contrario di quel che pensate voi: cioè senza me e appunto con un estraneo attorno. Vi sembra già questo un primo segno di pazzia? Forse perché non riflettete bene.</p>
+              <p>Poteva già essere in me la pazzia, non nego, ma vi prego di credere che l'unico modo d'esser soli veramente è questo che vi dico io. La solitudine non è mai con voi; è sempre senza di voi, è soltanto possibile con un estraneo attorno: luogo o persona che sia, che del tutto vi ignorino, che del tutto voi ignoriate, cosí che la vostra volontà e il vostro sentimento restino sospesi e smarriti in un'incertezza angosciosa e, cessando ogni affermazione di voi, cessi l'intimità stessa della vostra coscienza. La vera solitudine è in un luogo che vive per sé e che per voi non ha traccia né voce, e dove dunque l'estraneo siete voi.</p>
+              <p>Cosí volevo io esser solo. Senza me. Voglio dire senza quel me ch'io già conoscevo, o che credevo di conoscere. Solo con un certo estraneo, che già sentivo oscuramente di non poter piú levarmi di torno e ch'ero io stesso: l'estraneo inseparabile da me.</p>
+              <cite>Luigi Pirandello · <i>Uno, nessuno e centomila</i></cite>
+            </blockquote>
+          </article>
+        </section>
+
+        <section id="advent-view" aria-labelledby="advent-title" hidden>
+          <h2 class="section-heading" id="advent-title">Poesie nell’attesa</h2>
+
+  <article>
+    <p class="section-label">Avvento 22 · 21 dicembre 2026</p>
+    <h3 class="post-title">Di sera</h3>
+    <p class="section-label">Costantino Kavafis</p>
+    <blockquote>
+      <p>Non poteva comunque durare a lungo. L’esperienza<br>
+      di anni me lo insegna. Ma troppo presto<br>
+      intervenne il Destino a porvi fine.<br>
+      Fu breve quella vita bella.<br>
+      Ma come furono intensi i profumi,<br>
+      e in quali straordinari letti giacemmo,<br>
+      e a quale piacere concedemmo i corpi.</p>
+      <p>Un’eco di quei giorni di piacere,<br>
+      un’eco di quei giorni mi raggiunse,<br>
+      qualcosa del fuoco della nostra giovinezza:<br>
+      ripresi in mano una lettera,<br>
+      più e più volte la rilessi finché mancò la luce.</p>
+      <p>Poi per cambiare pensieri mi affacciai<br>
+      malinconico al balcone – guardando almeno<br>
+      un po’ della città amata,<br>
+      un po’ di movimento nella strada e nei negozi.</p>
+    </blockquote>
+  </article>
+
+  <article>
+    <p class="section-label">Avvento 21 · 20 dicembre 2026</p>
+    <h3 class="post-title">Io non ho bisogno di denaro</h3>
+    <p class="section-label">Alda Merini</p>
+    <blockquote>
+      <p>Io non ho bisogno di denaro.<br>
+      Ho bisogno di sentimenti.</p>
+      <p>Di parole, di parole scelte sapientemente,<br>
+      di fiori, detti pensieri,<br>
+      di rose, dette presenze,<br>
+      di sogni, che abitino gli alberi,<br>
+      di canzoni che faccian danzar le statue,<br>
+      di stelle che mormorino all’orecchio degli amanti...</p>
+      <p>Ho bisogno di poesia,<br>
+      questa magia che brucia la pesantezza delle parole,<br>
+      che risveglia le emozioni e dà colori nuovi.</p>
+    </blockquote>
+  </article>
+
+  <article>
+    <p class="section-label">Avvento 17 · 16 dicembre 2026</p>
+    <h3 class="post-title">Matteo XXV, 30</h3>
+    <p class="section-label">Jorge Luis Borges</p>
+    <blockquote>
+      <p>Il primo ponte di Constitución e ai miei piedi<br>
+      il fragore dei treni che tessevano labirinti di ferro.<br>
+      Fumo e fischi scalavano la notte,<br>
+      che d’un tratto fu il Giudizio Universale. Dall’orizzonte invisibile<br>
+      e dal centro del mio essere, una voce infinita<br>
+      disse queste cose (queste cose, non queste parole,<br>
+      che sono la mia povera traduzione temporale di un’unica parola):<br>
+      —stelle, pane, biblioteche orientali e occidentali,<br>
+      carte da gioco, scacchiere, gallerie, lucernari e cantine,<br>
+      un corpo umano per camminare sulla terra,<br>
+      unghie che crescono nella notte, nella morte,<br>
+      ombra che dimentica, specchi indaffarati che moltiplicano,<br>
+      declivi di musica, la più docile delle forme del tempo,<br>
+      frontiere del Brasile e dell’Uruguay, cavalli e mattini,<br>
+      un peso di bronzo e un esemplare della Saga di Grettir,<br>
+      algebra e fuoco, la carica di Junín nel tuo sangue,<br>
+      giorni più popolosi di Balzac, l’odore del caprifoglio,<br>
+      amore e vigilia d’amore e ricordi intollerabili,<br>
+      il sogno come un tesoro sepolto, il generoso caso<br>
+      e la memoria, che l’uomo non contempla senza vertigine,<br>
+      tutto questo ti è stato dato, e anche<br>
+      l’antico nutrimento degli eroi:<br>
+      la menzogna, la sconfitta, l’umiliazione.<br>
+      Invano ti abbiamo prodigato l’oceano;<br>
+      invano il sole, che videro gli occhi meravigliati di Whitman;<br>
+      hai consumato gli anni e gli anni hanno consumato te,<br>
+      e ancora non hai scritto il poema.</p>
+    </blockquote>
+  </article>
+</section>        
+
+        <section id="questions-view" aria-labelledby="questions-title" hidden>
+          <h2 class="section-heading" id="questions-title">So di non sapere</h2>
+          <p>Questo spazio è dedicato alle domande. Sarebbe bello tenere traccia delle cose che non sappiamo e che ci incuriosiscono, e vedere se, da qualche parte nel tempo o nello spazio, hanno trovato una risposta. O magari tante: più o meno certe, diverse tra loro. Risposte che ci convincono, ci cambiano, o semplicemente ci insegnano qualcosa sulle bizzarre regole di questo gioco spaventoso e divertente, che forse regole non ne ha.</p>
+          <p>Una domanda custodita come pretesto per tenere una lanternina sempre accesa su quello spiraglio di mondo che ci lascia intravedere. Una lanternina nascosta in qualche angolino recondito della testa, che si riaccende quando incontra qualcosa che riesce a illuminare: un libro, una poesia, una persona, una città, anche solo una parola…</p>
+        </section>
+      </main>
+
+      <aside class="menu" aria-label="Sezioni del blog">
+        <div class="menu-list">
+          <button type="button" data-view="home-view" aria-current="page">Home</button>
+          <button type="button" data-view="literature-view">Quando la letteratura ci legge</button>
+          <button type="button" data-view="questions-view">So di non sapere</button>
+          <button type="button" data-view="advent-view">Poesie nell’attesa</button>
+        </div>
+      </aside>
+    </div>
+
+    <footer><span>Ilgattoelavolpe</span></footer>
+  </div>
+  <script>
+    const viewButtons = document.querySelectorAll('[data-view]');
+    const views = document.querySelectorAll('main > section');
+    viewButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        views.forEach((view) => { view.hidden = view.id !== button.dataset.view; });
+        viewButtons.forEach((item) => {
+          if (item === button) item.setAttribute('aria-current', 'page');
+          else item.removeAttribute('aria-current');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="Uno spazio per le parole da custodire e le domande da portare con sé lungo il cammino.">
+  <link rel="icon" type="image/png" href="favicon-quadrato-trasparente.png">
+  <title>Ilgattoelavolpe</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbf7e9;
+      --ink: #29231d;
+      --muted: #7e725f;
+      --line: #e7dfca;
+      --accent: #806b45;
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.7; }
+    button { font: inherit; }
+    .wrap { width: min(100% - 3rem, 980px); margin-inline: auto; }
+    header { padding: 2rem 0; }
+    .wordmark { display: inline-flex; align-items: center; gap: .85rem; color: inherit; font-size: .98rem; letter-spacing: .04em; text-decoration: none; }
+    .brand-logo { display: block; width: 118px; height: auto; flex: none; }
+    .hero { padding: clamp(4rem, 12vw, 7rem) 0 4rem; border-bottom: 1px solid var(--line); }
+    h1 { font-size: clamp(2rem, 9vw, 5.4rem); font-weight: 400; letter-spacing: -.055em; line-height: .98; margin: 1.25rem 0; }
+    .intro { max-width: 34rem; color: #514638; font-size: 1.08rem; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: clamp(2rem, 7vw, 6rem); align-items: start; padding: 4rem 0 5rem; }
+    main { min-width: 0; }
+    .section-label { margin: 0 0 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+    .section-heading { margin: 0 0 1.5rem; color: var(--muted); font: .72rem/1.5 system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+    .post-title { font-size: clamp(1.55rem, 4vw, 2.2rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.2; margin: 0 0 1.25rem; }
     blockquote { margin: 0; padding: 1.4rem 0 1.4rem 1.5rem; border-left: 1px solid var(--accent); color: #514638; font-size: clamp(1.05rem, 2.7vw, 1.25rem); font-style: italic; }
     .home-dante { margin: 0 0 3rem; }
     .home-divider { border: 0; border-top: 1px solid var(--line); margin: -1rem 0 2rem; }
